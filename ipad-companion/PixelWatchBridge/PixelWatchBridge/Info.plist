@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>pixelwatchbridge</string>
+			</array>
+			<key>CFBundleURLName</key>
+			<string>com.pixelwatchbridge.ipad</string>
+		</dict>
+	</array>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_pwbridge._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>PixelWatch Bridge uses the local network to communicate with your Android phone for workout synchronization.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>PixelWatch Bridge reads workout data to automatically detect when you start a workout in Apple Fitness+ and sync it to your Pixel Watch.</string>
+</dict>
+</plist>
